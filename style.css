@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(to top, #4033ff, #9b94ff);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}   
+
+h1{
+  text-align: center;
+  color: aliceblue;
+}
+
+button{
+    background: #fff;
+    color: #333;
+    font-size: 1.1em;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+    width: 250px;
+    box-shadow: 0 5px 8px 5px rgba(0,0,0,0.2);
+    cursor: pointer;
+    
+}
+
+button:hover{
+    box-shadow: 0 5px 8px 5px rgba(81, 197, 27, 0.648);
+    transform: scale(1.1);
+}
